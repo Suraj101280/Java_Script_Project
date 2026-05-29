@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+        }
+        .box {
+            height: 300px;
+            width: 300px;
+            background-color: cadetblue;
+            margin-top: 20px;
+            transition: background-color 0.3s, background-image 0.3s;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+    </div>
+
+    <script>
+        let boxes = document.getElementsByClassName("box");
+
+        for (let i = 0; i < boxes.length; i++) {
+            boxes[i].addEventListener("mouseover", function () {
+                // 👇 Only changing background color now
+                //boxes[i].style.backgroundColor = "tomato";
+
+                // 👇 Only changing background color now
+                boxes[i].style.backgroundImage = "url('https://images.pexels.com/photos/1642228/pexels-photo-1642228.jpeg')";
+                boxes[i].style.backgroundSize = "cover";
+                //boxes[i].style.backgroundPosition = "center";
+            });
+
+            boxes[i].addEventListener("mouseout", function () {
+                boxes[i].style.backgroundImage = "";
+                boxes[i].style.backgroundColor = "cadetblue";
+            });
+        }
+    </script>
+</body>
+</html>

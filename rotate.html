@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Box Rotate with Image</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    .container {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .box {
+      height: 300px;
+      width: 300px;
+      background-color: aqua;
+      margin-top: 20px;
+      border-radius: 10px;
+      transition: transform 0.6s ease, background-color 0.3s, background-image 0.3s;
+      position: relative;
+      overflow: hidden;
+      /* will-change: transform; */
+    }
+
+    .box p {
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+      font-size: 20px;
+      color: brown;
+      text-align: justify;
+      margin-top: 85px;
+      margin-left: 10px;
+      margin-right: 10px;
+      transition: opacity 0.3s ease;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="box box1"><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus aliquid quibusdam est nulla totam optio ullam quo sit consequatur sint.</p></div>
+    <div class="box box2"><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus aliquid quibusdam est nulla totam optio ullam quo sit consequatur sint.</p></div>
+    <div class="box box3"><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus aliquid quibusdam est nulla totam optio ullam quo sit consequatur sint.</p></div>
+    <div class="box box4"><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus aliquid quibusdam est nulla totam optio ullam quo sit consequatur sint.</p></div>
+    <div class="box box5"><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus aliquid quibusdam est nulla totam optio ullam quo sit consequatur sint.</p></div>
+    <div class="box box6"><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus aliquid quibusdam est nulla totam optio ullam quo sit consequatur sint.</p></div>
+    <div class="box box7"><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus aliquid quibusdam est nulla totam optio ullam quo sit consequatur sint.</p></div>
+    <div class="box box8"><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus aliquid quibusdam est nulla totam optio ullam quo sit consequatur sint.</p></div>
+  </div>
+
+  <script>
+    let boxes = document.getElementsByClassName("box");
+
+    for (let i = 0; i < boxes.length; i++) {
+      boxes[i].addEventListener("mouseover", function () {
+        // Rotate the box
+        boxes[i].style.transform = "rotate(360deg)";
+
+        // Set background image
+        if (i === 0) {
+          boxes[i].style.backgroundImage = "url('https://wallpaperaccess.com/full/2299733.jpg')";
+        } else if (i === 1) {
+          boxes[i].style.backgroundImage = "url('https://tse4.mm.bing.net/th/id/OIP._MT9zSQcG7E9W3I4Dn1nDwAAAA')";
+        } else if (i === 2) {
+          boxes[i].style.backgroundImage = "url('https://2.bp.blogspot.com/-MPXD3Lz_ZFQ/WtBuRH4RXuI/AAAAAAAALwM/n5LmJSRJy9sSWEYsY3mzmSnP7VqMi7WEACLcBGAs/s720/ashima-narwal-yellow-saree5.jpg')";
+        } else if (i === 3) {
+          boxes[i].style.backgroundImage = "url('https://img.freepik.com/premium-photo/indian-woman_841014-16363.jpg')";
+        } else if (i === 4) {
+          boxes[i].style.backgroundImage = "url('https://wallpapercave.com/wp/wp7629262.jpg')";
+        } else if (i === 5) {
+          boxes[i].style.backgroundImage = "url('https://tse1.mm.bing.net/th/id/OIP.sufznLeq17tViBf17rXFNAHaJQ')";
+        } else if (i === 6) {
+          boxes[i].style.backgroundImage = "url('https://gallery.southindianactress.in/2021/04/Megha-Shetty-15-576x720.jpg')";
+        } else if (i === 7) {
+          boxes[i].style.backgroundImage = "url('https://wallpaperbat.com/img/492674-cute-girl-art-4k-iphone-hd-4k-wallpaper-image-background-photo-and-picture.jpg')";
+        }
+
+        boxes[i].style.backgroundSize = "cover";
+
+        // Hide text
+        let para = boxes[i].querySelector("p");
+        para.style.opacity = "0";
+      });
+
+      boxes[i].addEventListener("mouseout", function () {
+        // Reset rotation
+        boxes[i].style.transform = "rotate(0deg)";
+
+        // Remove background image
+        boxes[i].style.backgroundImage = "";
+        boxes[i].style.backgroundColor = "aqua";
+
+        // Show text
+        let para = boxes[i].querySelector("p");
+        para.style.opacity = "1";
+      });
+    }
+  </script>
+</body>
+</html>

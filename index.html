@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Box</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      .container {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      .box {
+        height: 300px;
+        width: 300px;
+        background-color: aqua;
+        margin-top: 20px;
+        transition: transform 0.6s ease, background-color 0.3s,
+          background-image 0.3s;
+        border-radius: 10px;
+        position: relative;
+        overflow: hidden;
+      }
+      p {
+        font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS",
+          sans-serif;
+        font-size: 20px;
+        color: brown;
+        text-align: justify;
+        margin-top: 85px;
+        margin-left: 10px;
+        margin-right: 10px;
+        /* background-color: white; */
+      }
+      /* .box:hover p {
+        opacity: 0;
+      } */
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="box box1">
+        <p>
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Delectus
+          aliquid quibusdam est nulla totam optio ullam quo sit consequatur
+          sint.
+        </p>
+      </div>
+      <div class="box box2">
+        <p>
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Delectus
+          aliquid quibusdam est nulla totam optio ullam quo sit consequatur
+          sint.
+        </p>
+      </div>
+      <div class="box box3">
+        <p>
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Delectus
+          aliquid quibusdam est nulla totam optio ullam quo sit consequatur
+          sint.
+        </p>
+      </div>
+      <div class="box box4">
+        <p>
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Delectus
+          aliquid quibusdam est nulla totam optio ullam quo sit consequatur
+          sint.
+        </p>
+      </div>
+      <div class="box box5">
+        <p>
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Delectus
+          aliquid quibusdam est nulla totam optio ullam quo sit consequatur
+          sint.
+        </p>
+      </div>
+      <div class="box box6">
+        <p>
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Delectus
+          aliquid quibusdam est nulla totam optio ullam quo sit consequatur
+          sint.
+        </p>
+      </div>
+      <div class="box box7">
+        <p>
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Delectus
+          aliquid quibusdam est nulla totam optio ullam quo sit consequatur
+          sint.
+        </p>
+      </div>
+      <div class="box box8">
+        <p>
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Delectus
+          aliquid quibusdam est nulla totam optio ullam quo sit consequatur
+          sint.
+        </p>
+      </div>
+    </div>
+    <script>
+      let boxes = document.getElementsByClassName("box");
+      for (let i = 0; i < boxes.length; i++) {
+        boxes[0].addEventListener("mouseover", function () {
+          boxes[0].style.backgroundImage =
+            "url('https://wallpaperaccess.com/full/2299733.jpg')";
+          boxes[0].style.backgroundSize = "cover";
+          //boxes[i].style.backgroundColor="green";
+          boxes[0].style.transform = "rotate(360deg)"; // 🔁 ROTATE
+
+          let para = boxes[0].querySelector("p");
+          para.style.opacity = "0";
+        });
+        boxes[0].addEventListener("mouseout", function () {
+          boxes[0].style.backgroundImage = "";
+          boxes[0].style.backgroundColor = "aqua";
+          boxes[0].style.transform = "rotate(0deg)"; // ⏪ RESET
+
+          let para = boxes[0].querySelector("p");
+          para.style.opacity = "1";
+        });
+
+        boxes[1].addEventListener("mouseover", function () {
+          boxes[1].style.backgroundImage =
+            "url('https://tse4.mm.bing.net/th/id/OIP._MT9zSQcG7E9W3I4Dn1nDwAAAA?r=0&cb=thfc1&w=412&h=549&rs=1&pid=ImgDetMain&o=7&rm=3')";
+          boxes[1].style.backgroundSize = "cover";
+          boxes[1].style.transform = "rotate(360deg)"; // 🔁 ROTATE
+
+          let para = boxes[1].querySelector("p");
+          para.style.opacity = "0";
+        });
+        boxes[1].addEventListener("mouseout", function () {
+          boxes[1].style.backgroundImage = "";
+          boxes[1].style.backgroundColor = "black";
+          boxes[1].style.transform = "rotate(0deg)"; // ⏪ RESET
+
+          let para = boxes[1].querySelector("p");
+          para.style.opacity = "1";
+        });
+
+        boxes[2].addEventListener("mouseover", function () {
+          boxes[2].style.backgroundImage =
+            "url('https://2.bp.blogspot.com/-MPXD3Lz_ZFQ/WtBuRH4RXuI/AAAAAAAALwM/n5LmJSRJy9sSWEYsY3mzmSnP7VqMi7WEACLcBGAs/s720/ashima-narwal-yellow-saree5.jpg')";
+          boxes[2].style.backgroundSize = "cover";
+          boxes[2].style.transform = "rotate(360deg)"; // 🔁 ROTATE
+
+          let para = boxes[2].querySelector("p");
+          para.style.opacity = "0";
+        });
+        boxes[2].addEventListener("mouseout", function () {
+          boxes[2].style.backgroundImage = "";
+          boxes[2].style.backgroundColor = "aqua";
+          boxes[2].style.transform = "rotate(0deg)"; // ⏪ RESET
+
+          let para = boxes[2].querySelector("p");
+          para.style.opacity = "1";
+        });
+
+        boxes[3].addEventListener("mouseover", function () {
+          boxes[3].style.backgroundImage =
+            "url('https://img.freepik.com/premium-photo/indian-woman_841014-16363.jpg')";
+          boxes[3].style.backgroundSize = "cover";
+          boxes[3].style.transform = "rotate(360deg)"; // 🔁 ROTATE
+
+          let para = boxes[3].querySelector("p");
+          para.style.opacity = "0";
+        });
+        boxes[3].addEventListener("mouseout", function () {
+          boxes[3].style.backgroundImage = "";
+          boxes[3].style.backgroundColor = "aqua";
+          boxes[3].style.transform = "rotate(0deg)"; // ⏪ RESET
+
+          let para = boxes[3].querySelector("p");
+          para.style.opacity = "1";
+        });
+
+        boxes[4].addEventListener("mouseover", function () {
+          boxes[4].style.backgroundImage =
+            "url('https://wallpapercave.com/wp/wp7629262.jpg')";
+          boxes[4].style.backgroundSize = "cover";
+          boxes[4].style.transform = "rotate(360deg)"; // 🔁 ROTATE
+
+          let para = boxes[4].querySelector("p");
+          para.style.opacity = "0";
+        });
+        boxes[4].addEventListener("mouseout", function () {
+          boxes[4].style.backgroundImage = "";
+          boxes[4].style.backgroundColor = "aqua";
+          boxes[4].style.transform = "rotate(0deg)"; // ⏪ RESET
+
+          let para = boxes[4].querySelector("p");
+          para.style.opacity = "1";
+        });
+
+        boxes[5].addEventListener("mouseover", function () {
+          boxes[5].style.backgroundImage =
+            "url('https://tse1.mm.bing.net/th/id/OIP.sufznLeq17tViBf17rXFNAHaJQ?r=0&cb=thfc1&w=1080&h=1350&rs=1&pid=ImgDetMain&o=7&rm=3')";
+          boxes[5].style.backgroundSize = "cover";
+          boxes[5].style.transform = "rotate(360deg)"; // 🔁 ROTATE
+
+          let para = boxes[5].querySelector("p");
+          para.style.opacity = "0";
+        });
+        boxes[5].addEventListener("mouseout", function () {
+          boxes[5].style.backgroundImage = "";
+          boxes[5].style.backgroundColor = "aqua";
+          boxes[5].style.transform = "rotate(0deg)"; // ⏪ RESET
+
+          let para = boxes[5].querySelector("p");
+          para.style.opacity = "1";
+        });
+
+        boxes[6].addEventListener("mouseover", function () {
+          boxes[6].style.backgroundImage =
+            "url('https://gallery.southindianactress.in/2021/04/Megha-Shetty-15-576x720.jpg')";
+          boxes[6].style.backgroundSize = "cover";
+          boxes[6].style.transform = "rotate(360deg)"; // 🔁 ROTATE
+
+          let para = boxes[6].querySelector("p");
+          para.style.opacity = "0";
+        });
+        boxes[6].addEventListener("mouseout", function () {
+          boxes[6].style.backgroundImage = "";
+          boxes[6].style.backgroundColor = "aqua";
+          boxes[6].style.transform = "rotate(0deg)"; // ⏪ RESET
+
+          let para = boxes[6].querySelector("p");
+          para.style.opacity = "1";
+        });
+
+        boxes[7].addEventListener("mouseover", function () {
+          boxes[7].style.backgroundImage =
+            "url('https://wallpaperbat.com/img/492674-cute-girl-art-4k-iphone-hd-4k-wallpaper-image-background-photo-and-picture.jpg')";
+          boxes[7].style.backgroundSize = "cover";
+          boxes[7].style.transform = "rotate(360deg)"; // 🔁 ROTATE
+
+          let para = boxes[7].querySelector("p");
+          para.style.opacity = "0";
+        });
+        boxes[7].addEventListener("mouseout", function () {
+          boxes[7].style.backgroundImage = "";
+          boxes[7].style.backgroundColor = "aqua";
+          boxes[7].style.transform = "rotate(0deg)"; // ⏪ RESET
+
+          let para = boxes[7].querySelector("p");
+          para.style.opacity = "1";
+        });
+      }
+    </script>
+  </body>
+</html>

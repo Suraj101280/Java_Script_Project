@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List And Search</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+
+        html,
+        body {
+            height: 100%;
+            width: 100%;
+            background-color: #F0F0F0;
+        }
+
+        .container {
+            width: 100%;
+            background-color: white;
+            max-width: 34rem;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            align-items: center;
+            margin: 50px auto;
+            padding: 50px 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.219);
+            border-radius: 10px;
+        }
+
+        #searchInput {
+            padding: 12px 10px;
+            width: 100%;
+            border: 1px solid rgba(0, 0, 0, 0.308);
+            border-radius: 5px;
+        }
+
+        .userContainer {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            width: 100%;
+        }
+
+        .userContainer .userItem {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            padding: 15px 15px;
+            background-color: #faf8f8;
+            width: 100%;
+            height: 6rem;
+        }
+
+        .userContainer .userItem .image {
+            height: 100%;
+            border-radius: 100%;
+            overflow: hidden;
+            aspect-ratio: 1/1;
+        }
+
+        .userContainer .userItem img {
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+            object-position: top;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="heading">User Directory</h1>
+        <input type="text" id="searchInput" placeholder="Search user with email or name....">
+        <div class="userContainer">
+             <!-- <div class="userItem">
+                <div class="image">
+                    <img src="https://wallpaperswide.com/download/beautiful_girl_6-wallpaper-3840x2400.jpg" alt="error loading image">
+                </div>
+                <div class="userDetails">
+                    <h3>Priti Chopra</h3>
+                    <p>pritimodel@chopra.com</p>
+                </div>
+            </div> -->
+            </div>
+        </div>
+    <script>
+	let userContainer = document.querySelector('.userContainer');
+let searchInput = document.querySelector('#searchInput');
+
+const users = [
+    {
+        profileUrl:'https://wallpaperswide.com/download/beautiful_girl_6-wallpaper-3840x2400.jpg',
+        name:'Priti Chopra',
+        email:'pritimodel@chopra.com'
+    },
+      {
+        profileUrl:'https://img.freepik.com/free-photo/fashion-model-black-sunglasses-head_114579-8615.jpg?t=st=1774524365~exp=1774527965~hmac=7b5a1f9dd752393cfd4fb6b5ceda121a8112ecaaee4030ae52b9194fea2c3701&w=1060',
+        name:'Neha Singh',
+        email:'nehasingh@gmail.com'
+    },
+      {
+        profileUrl:'https://img.freepik.com/free-photo/beautiful-young-woman-posing-park_1153-6550.jpg?t=st=1774524561~exp=1774528161~hmac=45390beebc1cec9128c4534c2f6efaad573d6e5582da525c29316fccabf67c21&w=1060',
+        name:'Jennifer Lawrence',
+        email:'jennifer@lawrence.com'
+    },
+      {
+        profileUrl:'https://img.freepik.com/free-photo/beautiful-brunette-woman-posing-camera_114579-64928.jpg?t=st=1774524787~exp=1774528387~hmac=ab267d17d35a279d8717931ec0325023a54dd42a3381d5d2feeb347c3279af11&w=1060',
+        name:'Tara Sharma',
+        email:'tarababu@sharma.com'
+    },
+]
+
+function renderUsers(arr) {
+
+    userContainer.innerHTML = ''
+
+    arr.map(function (obj) {
+        let { profileUrl, name, email } = obj
+
+        let divElem = document.createElement('div');
+        divElem.className = 'userItem'
+        divElem.innerHTML = `
+            <div class="image">
+                <img src=${profileUrl} alt="error loading image">
+            </div>
+            <div class="userDetails">
+                <h3>${name}</h3>
+                <p>${email}</p>
+            </div>
+        `
+        userContainer.append(divElem);
+    })
+}
+
+renderUsers(users); // initial render
+
+function handleSearch(e) {
+    let searchValue = e.target.value;
+    let filteredUsers = users.filter(obj => {
+        return (
+            obj.name.toLowerCase().includes(searchValue.toLowerCase()) ||
+            obj.email.toLowerCase().includes(searchValue.toLowerCase())
+        )
+    })
+    renderUsers(filteredUsers)
+}
+
+searchInput.addEventListener('input', handleSearch)
+	</script>
+</body>
+</html>

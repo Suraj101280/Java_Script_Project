@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Color</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        #color{
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            text-align: justify;
+            margin: 10px;
+            font-size: 20px;
+        }
+        button.b{
+            border: none;
+            padding: 15px 32px;
+            text-align: center;
+            /* text-decoration: none; */
+            font-size: 20px;
+            margin-left: 50px;
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+        #b1{
+            background-color: red;
+            color: white;
+        }
+        #b2{
+            background-color: green;
+            color: white;
+        }
+        #b3{
+            background-color: blue;
+            color: white;
+        }
+        #b4{
+            background-color: teal;
+            color: white;
+        }
+        #b5{
+            background-color: purple;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <p id="color">Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque officia suscipit, ullam at, quibusdam fugit, necessitatibus ut pariatur distinctio quaerat laboriosam minima est commodi similique. Debitis laborum officiis ratione ad omnis quaerat vero velit et illum soluta non, maiores quibusdam doloremque labore blanditiis eos. Facilis eum ipsum consequatur sunt odit dolore quod sed quaerat exercitationem possimus consequuntur soluta, harum deleniti recusandae id nulla culpa repellendus laudantium ratione hic, ad nobis? Qui esse magni velit architecto quasi deserunt aperiam unde maxime veritatis officia quas, doloribus perspiciatis dolor eum vitae molestias illo vel labore cupiditate. Veritatis voluptatum amet vel provident praesentium sint, commodi, officiis maxime, magnam quam at. Accusamus molestias praesentium, voluptas dolore assumenda quisquam numquam a incidunt doloribus, amet maxime est nisi nobis culpa illo earum non inventore, expedita quasi nostrum at maiores veniam laboriosam. Rem quam assumenda alias unde autem amet maxime, perferendis magni voluptatum, a quis numquam natus architecto. Delectus ab sed, quibusdam debitis dignissimos aspernatur voluptatibus pariatur provident vitae optio facere a ad. Debitis dolorem repudiandae et ipsam, natus assumenda! In non qui officiis est pariatur vitae illum harum dolores reprehenderit quidem, explicabo ducimus deserunt corrupti iusto consequatur dicta magni quis quo mollitia nihil accusamus neque labore sed quasi. Facere iusto recusandae commodi, quia omnis ab dolor harum sunt ex repellat ipsum quidem libero modi, fugiat obcaecati distinctio! Nulla perspiciatis nobis id ipsa fugit? Voluptates dolorem non, soluta itaque necessitatibus deleniti voluptate dolore natus, incidunt magni, repellendus dolorum! Voluptas aspernatur, facilis, ad non eveniet soluta fugit fugiat error nemo molestias labore similique quaerat rerum tempora. Corrupti aperiam aliquid neque minus nam, debitis deserunt architecto eligendi nihil pariatur voluptate. Nesciunt, delectus est rerum neque inventore numquam minus quasi ipsam aliquam vero fuga quod nemo nobis perferendis dolores. Architecto natus omnis nam maxime recusandae excepturi libero ipsa officiis saepe, et unde deleniti odit deserunt ipsum praesentium officia suscipit perferendis. Sed rem expedita qui, iste quae neque. Porro cumque repellat possimus, est autem odio atque neque rerum aspernatur eum facere ex reiciendis dolorum in. Dolorem expedita totam obcaecati, saepe quos a ad perferendis ipsum, omnis in cumque illo eos? Sequi ea nulla id in animi ipsum ab omnis deleniti temporibus, ducimus modi autem veniam quasi, distinctio quibusdam nostrum facilis? Delectus cupiditate aut eligendi voluptas quaerat saepe optio laborum. Repellat voluptatum dolore enim! Ipsam ipsum id velit quod illo vel, tenetur doloribus aut eum qui error facilis accusamus eveniet quae dolorum quo in fugit vitae doloremque. Quis modi consequatur cupiditate, veritatis ipsa asperiores eveniet sed! Nesciunt mollitia corrupti, eveniet provident, sunt est sed eius saepe eos consequatur enim rem nulla aperiam quia eum obcaecati nobis unde vel ad adipisci quisquam eaque earum nisi totam? Aliquid voluptatem pariatur esse iste sint atque, nulla cupiditate suscipit adipisci optio a? Natus expedita qui laudantium dolorum deserunt tenetur laboriosam, molestias debitis accusamus id modi dignissimos iusto aperiam consequuntur distinctio rem blanditiis ex. Odio deleniti expedita totam aut dicta ut, perspiciatis accusantium quam eos quod doloribus, nihil culpa modi qui a. Reiciendis voluptates corporis cum ipsa voluptatibus!</p>
+    <div>
+        <button id="b1" class="b">Red</button>
+        <button id="b2" class="b">Green</button>
+        <button id="b3" class="b">Blue</button>
+        <button id="b4" class="b">Teal</button>
+        <button id="b5" class="b">Purple</button>
+    </div>
+    <script>
+        document.getElementById("b1").addEventListener('click',function(){
+            let h=document.getElementById("color");
+            h.style.color="red";
+            h.style.backgroundColor="black";
+        });
+
+        document.getElementById("b2").addEventListener('click',function(){
+            let h=document.getElementById("color");
+            h.style.color="green";
+            h.style.backgroundColor="white";
+        });
+
+        document.getElementById("b3").addEventListener('click',function(){
+            let h=document.getElementById("color");
+            h.style.color="blue";
+            h.style.backgroundColor="silver";
+        });
+
+        document.getElementById("b4").addEventListener('click',function(){
+            let h=document.getElementById("color");
+            h.style.color="teal";
+            h.style.backgroundColor="aquamarine";
+        });
+
+        document.getElementById("b5").addEventListener('click',function(){
+            let h=document.getElementById("color");
+            h.style.color="purple";
+            h.style.backgroundColor="orange";
+        });
+    </script>
+</body>
+</html>
